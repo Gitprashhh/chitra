@@ -21,9 +21,17 @@
 
 ## Install
 
-1. On an Android phone (Android 10 or newer), download `Chitra-1.4-beta.apk` from [Releases](https://github.com/Gitprashhh/chitra/releases).
-2. Open the file. If Android asks, allow your browser to install apps.
-3. Android may warn that the app is not from the Play Store. That is expected for a beta shared here.
+You need a phone with Android 10 or newer.
+
+1. On the phone, download [Chitra-1.4-beta.apk](https://github.com/Gitprashhh/chitra/releases/download/v1.4-beta/Chitra-1.4-beta.apk) (about 170 MB).
+2. If your browser says **"File might be harmful"**, tap **Download anyway**. Browsers can show this for any app file that does not come from the Play Store.
+3. Open the file. If Android asks, allow your browser to install apps, then go back and tap **Install**.
+
+Only download Chitra from this page. To check that your copy is the real one, its SHA-256 is:
+
+```
+a9d594bb1e219fdc6a2d315960764502e479c8b73f7de538067a7b18dc3924aa
+```
 
 ## Source
 
