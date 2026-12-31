@@ -17,7 +17,8 @@
 - **Fix**: names what is wrong with a photo, and corrects it in one tap
 - **Depth**: relight or soften the background separately from the subject
 - **Lamp** and **double exposure**: put new light on a photo, or lay two photos over each other
-- **Light, color, detail and glow** controls, all on one dial
+- **White balance**: set it in one tap, pick a grey in the photo, or choose the light it was taken in
+- **Light, white, color, detail and glow** controls, all on one dial, with their own settings for shadows, highlights and skin
 - **Camera** with framing guides, the look applied live, and a zoom that finds the frame
 - **Video** grading, and `.cube` LUT import
 - **Widgets** for your home screen
@@ -34,7 +35,7 @@ You need a phone with Android 10 or newer.
 Only download Chitra from this page. To check that your copy is the real one, its SHA-256 is:
 
 ```
-fa087ffece536b83ddeb98a3f1f1e7f3c7c8d2a0d0a9111ac4522be8fa826ca0
+be7cc4b11952f553e062bbfe36783895e5e4c2b3f91462c001a98b0e72294401
 ```
 
 ## Source
