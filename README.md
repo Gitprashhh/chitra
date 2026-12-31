@@ -34,7 +34,7 @@ You need a phone with Android 10 or newer.
 Only download Chitra from this page. To check that your copy is the real one, its SHA-256 is:
 
 ```
-f31812eaf76f80441110ccfc130a387d5530ebc00c5ba2b5df8f84fff34903d7
+fa087ffece536b83ddeb98a3f1f1e7f3c7c8d2a0d0a9111ac4522be8fa826ca0
 ```
 
 ## Source
