@@ -10,27 +10,31 @@
 
 ## What it does
 
-- **Film looks** modelled on how film responds to light, with real grain, halation and bloom
+- **50 film looks**, Indian and Y2K sets among them, modelled on how film responds to light, with real grain, halation and bloom
 - **Copy a look** from any reference photo, and save it as your own preset
+- **Your own films**: set any look, name it, and use it again
+- **Edits**: every edit is kept with its settings, so you can carry on later
 - **Fix**: names what is wrong with a photo, and corrects it in one tap
 - **Depth**: relight or soften the background separately from the subject
+- **Lamp** and **double exposure**: put new light on a photo, or lay two photos over each other
 - **Light, color, detail and glow** controls, all on one dial
-- **Camera** with framing guides and the look applied live
+- **Camera** with framing guides, the look applied live, and a zoom that finds the frame
 - **Video** grading, and `.cube` LUT import
+- **Widgets** for your home screen
 - **Private**: Chitra has no internet permission. Your photos stay on your phone
 
 ## Install
 
 You need a phone with Android 10 or newer.
 
-1. On the phone, download [Chitra-1.4-beta.apk](https://github.com/Gitprashhh/chitra/releases/download/v1.4-beta/Chitra-1.4-beta.apk) (about 170 MB).
+1. On the phone, download [Chitra-1.5-beta.apk](https://github.com/Gitprashhh/chitra/releases/download/v1.5-beta/Chitra-1.5-beta.apk) (about 170 MB).
 2. If your browser says **"File might be harmful"**, tap **Download anyway**. Browsers can show this for any app file that does not come from the Play Store.
 3. Open the file. If Android asks, allow your browser to install apps, then go back and tap **Install**.
 
 Only download Chitra from this page. To check that your copy is the real one, its SHA-256 is:
 
 ```
-a9d594bb1e219fdc6a2d315960764502e479c8b73f7de538067a7b18dc3924aa
+a8fa64d7c215af8c37bc4f64241c85758e5a333ca0f10b6483c59c58fce5ec87
 ```
 
 ## Source
